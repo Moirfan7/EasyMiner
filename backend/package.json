@@ -1,0 +1,16 @@
+{
+  "name": "easyminer-backend",
+  "version": "1.0.0",
+  "description": "Backend for EasyMiner digital coin mining desktop software",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.12",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5",
+    "socket.io-client": "^4.8.3"
+  }
+}
